@@ -551,7 +551,13 @@
       "images/it/it2_momo.jpg"
     ],
     "caption": "That \"MoMo refund — just send the code\" message? It's a trap 🚨\nNo real agent or bank ever asks for your PIN or OTP. Share this with your team.\nwww.evaglobalsolution.com\n\n#Cybersecurity #MobileMoney #FraudAlert #Uganda #Rwanda #EVAGlobal",
-    "status": "pending"
+    "status": "posted",
+    "posted_ids": {
+      "facebook": "1396011640259694_122114379555521359",
+      "instagram": "17921199819544811",
+      "threads": "https://www.threads.com/@evaglobalsolution/post/DgQGl1TFIJn",
+      "x": "https://twitter.com/EVA_GlobalSol/status/2126351601791009200"
+    }
   },
   {
     "day": 103,
