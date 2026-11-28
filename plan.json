@@ -568,7 +568,13 @@
       "images/it/it1_whatsapp.jpg"
     ],
     "caption": "Your business WhatsApp can be stolen in 30 seconds 📱\nOne code is all a scammer needs. Turn on two-step verification today — it takes 2 minutes.\nwww.evaglobalsolution.com\n\n#Cybersecurity #WhatsApp #SmallBusiness #Kampala #Kigali #EVAGlobal",
-    "status": "pending"
+    "status": "posted",
+    "posted_ids": {
+      "facebook": "1396011640259694_122114629509521359",
+      "instagram": "17957451147334303",
+      "threads": "https://www.threads.com/@evaglobalsolution/post/DgSreF9m8PK",
+      "x": "https://twitter.com/EVA_GlobalSol/status/2126714164571713658"
+    }
   },
   {
     "day": 104,
