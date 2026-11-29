@@ -590,7 +590,13 @@
       "images/it/it5_signs_06.jpg"
     ],
     "caption": "5 signs your business email is already hacked 📧\nStrange sent emails, clients getting fake invoices from you, forwarding rules you didn't set, passwords failing, logins from odd locations. Swipe through — and if any sound familiar, talk to us.\nwww.evaglobalsolution.com\n\n#Cybersecurity #EmailSecurity #SmallBusiness #Kampala #Kigali #EVAGlobal",
-    "status": "pending"
+    "status": "posted",
+    "posted_ids": {
+      "facebook": "1396011640259694_122114844735521359",
+      "instagram": "18456283765122697",
+      "x": "https://twitter.com/EVA_GlobalSol/status/2127076563917148616",
+      "threads": "unconfirmed (1st call: unknown error; retry: Buffer says duplicate, likely posted)"
+    }
   },
   {
     "day": 105,
