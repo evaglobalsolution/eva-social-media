@@ -624,7 +624,13 @@
       "images/it/it6_invoice.jpg"
     ],
     "caption": "A supplier emails you \"new bank details\" for payment. Fake-invoice fraud has cost East African businesses millions 💸\nAlways verify by phone before paying. We secure your email so it can't be spoofed in your name.\nwww.evaglobalsolution.com\n\n#Cybersecurity #FraudAlert #Business #Uganda #Rwanda #EVAGlobal",
-    "status": "pending"
+    "status": "posted",
+    "posted_ids": {
+      "facebook": "1396011640259694_122115321981521359",
+      "instagram": "18656942932049337",
+      "threads": "https://www.threads.com/@evaglobalsolution/post/DgaZzmgIY8a",
+      "x": "https://twitter.com/EVA_GlobalSol/status/2127801231468900564"
+    }
   },
   {
     "day": 107,
