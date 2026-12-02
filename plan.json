@@ -641,7 +641,13 @@
       "images/it/it3_phishtest.jpg"
     ],
     "caption": "Would your staff click a fake \"salary update\" email? 🎣\nWe can safely test your team and show you the gaps — free for the first 5 businesses in Kampala & Kigali.\nReply or visit www.evaglobalsolution.com\n\n#Cybersecurity #Phishing #SmallBusiness #Kampala #Kigali #EVAGlobal",
-    "status": "pending"
+    "status": "posted",
+    "posted_ids": {
+      "facebook": "1396011640259694_122115546033521359",
+      "instagram": "18135347995835979",
+      "threads": "https://www.threads.com/@evaglobalsolution/post/Dgc-q-zFPKj",
+      "x": "https://twitter.com/EVA_GlobalSol/status/2128163768127369642"
+    }
   },
   {
     "day": 108,
