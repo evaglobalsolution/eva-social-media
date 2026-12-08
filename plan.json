@@ -485,7 +485,13 @@
       "images/p25_founder.jpg"
     ],
     "caption": "Meet the founder 👋\nI'm Gadelseed, a cybersecurity and ICT consultant based in Kigali. EVA is how we help businesses grow safely across East Africa. Ask me anything below.\nwww.evaglobalsolution.com\n\n#Kigali #Rwanda #SmallBusiness #Entrepreneur #EastAfrica #EVAGlobal",
-    "status": "pending"
+    "status": "posted",
+    "posted_ids": {
+      "facebook": "1396011640259694_122116787097521359",
+      "instagram": "18123809387050747",
+      "threads": "https://www.threads.com/@evaglobalsolution/post/DgsbUyuGu3r",
+      "x": "https://twitter.com/EVA_GlobalSol/status/2130337837446787226"
+    }
   },
   {
     "day": 26,
