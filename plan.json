@@ -508,7 +508,13 @@
       "images/p26_pass_07.jpg"
     ],
     "caption": "Password vs passphrase 🔑\nLonger beats complex. Swipe to see why \"Kigali coffee rain 2026\" beats \"K@g!1\".\nwww.evaglobalsolution.com\n\n#Cybersecurity #InfoSec #SmallBusiness #Kigali #Rwanda #EVAGlobal",
-    "status": "pending"
+    "status": "posted",
+    "posted_ids": {
+      "facebook": "1396011640259694_122117921193521359",
+      "instagram": "18106708064382306",
+      "threads": "https://www.threads.com/@evaglobalsolution/post/Dg74J-Dm-7H",
+      "x": "https://twitter.com/EVA_GlobalSol/status/2132512283347587486"
+    }
   },
   {
     "day": 27,
