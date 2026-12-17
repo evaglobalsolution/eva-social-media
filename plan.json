@@ -568,7 +568,17 @@
       "videos/EVA_Script_6.mp4"
     ],
     "caption": "Free website security check for businesses in Kigali 🔍\nWe check HTTPS, outdated software, exposed admin pages and email spoofing. Send us your link.\nwww.evaglobalsolution.com\n\n#Cybersecurity #InfoSec #SmallBusiness #Kigali #Rwanda #EVAGlobal",
-    "status": "pending"
+    "status": "posted",
+    "youtube": "U7qdb_BRdT8",
+    "tiktok": "sent",
+    "posted_ids": {
+      "facebook": "1715542750248949",
+      "youtube": "https://www.youtube.com/watch?v=U7qdb_BRdT8",
+      "tiktok": "buffer:6b240cc4e8ab265a490b4255",
+      "threads": "buffer:6b240cde88e690df8709c5f7",
+      "x": "buffer:6b240cf9495f99943e023fe4",
+      "instagram_error": "Video is still processing (failed after retry)"
+    }
   },
   {
     "day": 30,
