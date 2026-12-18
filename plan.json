@@ -593,7 +593,13 @@
       "images/p30_recap_05.jpg"
     ],
     "caption": "30 days, 30 tips 📌\nThe best of our cybersecurity, shipping and travel advice in one post. Save it. What should we cover next?\nwww.evaglobalsolution.com\n\n#Kigali #Rwanda #SmallBusiness #Entrepreneur #EastAfrica #EVAGlobal",
-    "status": "pending"
+    "status": "posted",
+    "posted_ids": {
+      "facebook": "1396011640259694_122118791565521359",
+      "instagram": "18131511622916537",
+      "threads": "https://www.threads.com/@evaglobalsolution/post/DhGLUOnlL7F",
+      "x": "https://twitter.com/EVA_GlobalSol/status/2133961792262975662"
+    }
   },
   {
     "day": 101,
